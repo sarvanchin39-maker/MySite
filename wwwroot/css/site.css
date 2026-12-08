@@ -15,11 +15,11 @@ font-size: 16px;
 }
 /* ===== Navbar and footer colours ===== */
 .navbar { background-color: #14284B !important; }
-.navbar-brand { color: #C9A24B !important; font-weight: 700; }
+.navbar-brand { color: #fbeb03 !important; font-weight: 700; }
 .navbar .nav-link { color: #FFFFFF !important; text-align: center; line-height: 1.2; }
 .navbar .nav-link small { font-size: 12px; color: #C7D0E6; }
 .footer { background-color: #14284B; color: #C7D0E6 !important; text-align: center; }
-.footer a { color: #C9A24B; }
+.footer a { color: #f1a705; }
 /* ===== Page parts ===== */
 .page-title { font-size: 2rem; font-weight: 700; color: #14284B; margin: 0; }
 .page-title small { display: block; font-size: 1rem; font-weight: 400; color: #7A1F2B; }
@@ -80,3 +80,44 @@ font-size: 16px;
     height: 3px;
     background-color: #d4a63a;
 }
+
+
+
+
+/* fixed about content and fixed about image in Homepage ASP.NET Razor */
+
+.about-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    gap: 40px;
+    max-width: 1200px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+.about-content {
+    flex: 1;
+    text-align: left;
+    
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-content p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 370px;
+    object-fit: contain;
+}
+
+

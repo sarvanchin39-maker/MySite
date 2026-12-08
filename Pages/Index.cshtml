@@ -1,13 +1,31 @@
-﻿@page
+﻿
+@page
 @model IndexModel
 @{
     ViewData["Title"] = "Home page";
 }
 
 <div class="text-center">
-    <marquee behavior="" direction="right">
-        <h1 class="display-4 text-info fw-bold">Welcome To Learning ASP.NET !</h1>
+    <marquee behavior="alternate" direction="right">
+        <i><h1 style="font-family: Arial, Helvetica, sans-serif; color:rgb(239, 200, 6)" class="display-4 fw-bold">💻 Welcome To ASP.NET ! 💻</h1></i>
     </marquee>
-        <h2><i>Hello My name is Vanchin. I am lerning ASP.NET Core.</i></h2>
-        
+    <br /><br />
+    <h2><i>Hello My name is Vanchin. I am lerning ASP.NET Core.</i></h2>
+
+    <br />
+    <div class="about-wrap">
+
+        <div class="about-content">
+            <p>
+                <strong>Learning ASP.NET Core Razor Pages</strong>
+                <br />
+                Explore the world of web development with ASP.NET Core Razor Pages. Learn how to build modern, responsive, and dynamic websites using C#, HTML, CSS, and Razor syntax. Step by step, turning knowledge into real-world projects.
+            </p>
+        </div>
+
+        <div class="about-image">
+            <img src="~/image/asp.net_image.png" alt="ASP.NET Core">
+        </div>
+
+    </div>
 </div>
