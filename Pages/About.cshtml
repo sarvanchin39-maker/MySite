@@ -1,0 +1,24 @@
+﻿@page
+@model AboutModel
+@{
+    ViewData["Title"] = "About";
+}
+
+<div class="about-wrap">
+    <div>
+        <img class="rounded-circle mb-3" style="width:200px; height:200px; object-fit:cover; object-position:top;" src="~/image/photo.png" alt="Profile Image" />
+        <h1 class="page-title">@Model.Me.FullNameKhmer <small>@Model.Me.FullName</small></h1>
+        <p>@Model.Me.Title</p>
+        <p>@Model.Me.Summary</p>
+    </div>
+</div>
+
+<div class="card-box">
+<h2>ចំ ណា ប់ អា រម្ម ណ៍ | Interests</h2>
+<ul>
+@foreach (var item in Model.Me.Interests)
+{
+<li>@item</li>
+}
+</ul>
+</div>

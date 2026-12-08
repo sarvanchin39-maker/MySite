@@ -1,0 +1,24 @@
+﻿@page
+@model ContactModel
+@{
+ViewData["Title"] = "Contact";
+}
+<h1 class="page-title">ទំ នា ក់ ទំ នង <small>Contact me</small></h1>
+<div class="card-grid">
+<div class="card-box">
+<h2>អ៊ី មែ ល | Email</h2>
+<a href="mailto:@Model.Me.Email">@Model.Me.Email</a>
+</div>
+<div class="card-box">
+<h2>ទូ រស័ ព្ទ | Phone</h2>
+<p>@Model.Me.Phone</p>
+</div>
+<div class="card-box">
+<h2>អា សយដ្ឋា ន | Address</h2>
+<p>@Model.Me.Address</p>
+</div>
+<div class="card-box">
+<h2>តេ ឡេ ក្រា ម | Telegram</h2>
+<p>@Model.Me.Telegram</p>
+</div>
+</div>

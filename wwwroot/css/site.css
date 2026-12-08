@@ -1,0 +1,82 @@
+/* ===== Mini-Assignment 4: Khmer font ===== */
+@font-face {
+font-family: "Battambang";
+src: url("../fonts/Battambang-Regular.ttf") format("truetype");
+font-weight: 400;
+}
+@font-face {
+font-family: "Battambang";
+src: url("../fonts/Battambang-Bold.ttf") format("truetype");
+font-weight: 700;
+}
+body {
+font-family: "Battambang", "Segoe UI", Arial, sans-serif;
+font-size: 16px;
+}
+/* ===== Navbar and footer colours ===== */
+.navbar { background-color: #14284B !important; }
+.navbar-brand { color: #C9A24B !important; font-weight: 700; }
+.navbar .nav-link { color: #FFFFFF !important; text-align: center; line-height: 1.2; }
+.navbar .nav-link small { font-size: 12px; color: #C7D0E6; }
+.footer { background-color: #14284B; color: #C7D0E6 !important; text-align: center; }
+.footer a { color: #C9A24B; }
+/* ===== Page parts ===== */
+.page-title { font-size: 2rem; font-weight: 700; color: #14284B; margin: 0; }
+.page-title small { display: block; font-size: 1rem; font-weight: 400; color: #7A1F2B; }
+.about-wrap { display: flex; gap: 32px; align-items: center; margin-bottom: 24px; }
+.photo { width: 170px; height: 170px; border-radius: 50%; border: 5px solid #C9A24B; object-fit: cover; }
+.card-box { border: 1px solid #D5DBE8; border-radius: 10px; background: #F4F6FA; padding: 16px; }
+.card-box h2 { font-size: 1rem; font-weight: 700; color: #bc1329; }
+.card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+.section-title { font-size: 1.25rem; font-weight: 700; color: #14284B; border-bottom: 3px solid #C9A24B; display: inline-block; margin-top: 24px; }
+.resume-table { width: 100%; margin-top: 8px; }
+.resume-table td { padding: 10px; }
+.resume-table tr:nth-child(odd) { background: #F4F6FA; }
+.years { width: 150px; font-weight: 700; color: #7A1F2B; }
+.chip { display: inline-block; background: #14284B; color: #FFFFFF; border-radius: 16px; padding: 5px 14px; margin: 4px 6px 0 0; }
+.site-navbar {
+    background-color: #0f2147;
+    border-bottom: 2px solid #8b1a1a;
+    padding: .6rem 0;
+}
+
+.site-navbar .navbar-brand {
+    font-family: 'Roboto Slab', serif;
+    font-weight: 700;
+    color: #d4a63a;
+}
+
+.site-navbar .nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    padding: .25rem 1rem;
+    line-height: 1.2;
+    position: relative;
+}
+
+.site-navbar .nav-km {
+    font-family: 'Noto Sans Khmer', sans-serif;
+    font-size: 1rem;
+}
+
+.site-navbar .nav-en {
+    font-size: .75rem;
+    opacity: .85;
+}
+
+.site-navbar .nav-link:hover {
+    color: #d4a63a;
+}
+
+/* gold underline on the active page */
+.site-navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 25%;
+    right: 25%;
+    bottom: -6px;
+    height: 3px;
+    background-color: #d4a63a;
+}

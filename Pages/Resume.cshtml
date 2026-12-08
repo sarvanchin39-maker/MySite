@@ -1,0 +1,23 @@
+﻿@page
+@model ResumeModel
+@{
+ViewData["Title"] = "Resume";
+}
+<h1 class="page-title">ប្រ វត្តិ រូ ប <small>Resume</small></h1>
+<h2 class="section-title">កា រអប់ រំ | Education</h2>
+<table class="resume-table">
+@foreach (var e in Model.Me.Education)
+{
+<tr>
+<td class="years">@e.Years</td>
+<td>@e.Title, @e.Place</td>
+</tr>
+}
+</table>
+<h2 class="section-title">ជំ នា ញ | Skills</h2>
+<div>
+@foreach (var s in Model.Me.Skills)
+{
+<span class="chip">@s</span>
+}
+</div>
